@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Disallow: /BlogLLE/wp-admin/
+Disallow: /BlogLLE/wp-login.php
+
+Sitemap: https://legacylawexpert.com/sitemap.xml
