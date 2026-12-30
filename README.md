@@ -1,6 +1,6 @@
 # legacylawexpert-react
 
-#**Official React website for Legacy Law Expert – Legal Advocacy & Consultancy Services in India.**
+<h3>Official React website for Legacy Law Expert – Legal Advocacy & Consultancy Services in India.</h3>
 
 
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
